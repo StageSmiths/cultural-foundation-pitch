@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Four Productions Cultural Foundation Pitch</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --sand: #C9A05A;
+    --sand-light: #E8C98A;
+    --sand-pale: #F5E6C8;
+    --deep: #0D0A06;
+    --ink: #1A1410;
+    --surface: #201810;
+    --surface2: #2A2018;
+    --text: #F0E8D8;
+    --muted: #9A8870;
+    --teal: #2EC4B6;
+    --rose: #C4594A;
+    --sage: #5A8A6A;
+    --sky: #4A7AAA;
+  }
+
+- { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+background: var(–deep);
+color: var(–text);
+font-family: ‘DM Sans’, sans-serif;
+line-height: 1.6;
+}
+
+/* ===================== COVER ===================== */
+.cover {
+min-height: 100vh;
+background: linear-gradient(160deg, #0D0A06 0%, #1A1008 40%, #0F0D08 100%);
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+text-align: center;
+padding: 60px 40px;
+position: relative;
+overflow: hidden;
+}
+
+.cover::before {
+content: ‘’;
+position: absolute;
+inset: 0;
+background:
+radial-gradient(ellipse 80% 50% at 50% 60%, rgba(201,160,90,0.08) 0%, transparent 70%),
+radial-gradient(ellipse 40% 40% at 20% 20%, rgba(201,160,90,0.04) 0%, transparent 60%);
+}
+
+/* Arabic geometric ornament SVG background */
+.cover-ornament {
+position: absolute;
+top: 50%; left: 50%;
+transform: translate(-50%, -50%);
+width: min(700px, 90vw);
+height: min(700px, 90vw);
+opacity: 0.04;
+}
+
+.cover-content { position: relative; z-index: 1; }
+
+.cover-pre {
+font-size: 11px;
+font-weight: 600;
+letter-spacing: 4px;
+text-transform: uppercase;
+color: var(–sand);
+margin-bottom: 24px;
+display: flex;
+align-items: center;
+gap: 16px;
+justify-content: center;
+}
+
+.cover-pre::before,
+.cover-pre::after {
+content: ‘’;
+width: 40px; height: 1px;
+background: linear-gradient(90deg, transparent, var(–sand));
+}
+
+.cover-pre::after { background: linear-gradient(90deg, var(–sand), transparent); }
+
+.cover-title {
+font-family: ‘Playfair Display’, serif;
+font-size: clamp(42px, 8vw, 80px);
+font-weight: 900;
+line-height: 1.0;
+color: #fff;
+margin-bottom: 10px;
+letter-spacing: -1px;
+}
+
+.cover-title span { color: var(–sand); }
+
+.cover-arabic {
+font-size: clamp(18px, 3vw, 28px);
+color: var(–sand-light);
+letter-spacing: 4px;
+margin-bottom: 28px;
+font-weight: 300;
+opacity: 0.7;
+}
+
+.cover-sub {
+font-size: 15px;
+color: var(–muted);
+max-width: 480px;
+margin: 0 auto 40px;
+font-weight: 300;
+line-height: 1.7;
+}
+
+.cover-meta {
+display: flex;
+gap: 32px;
+justify-content: center;
+flex-wrap: wrap;
+}
+
+.cover-meta-item {
+text-align: center;
+}
+
+.cover-meta-val {
+font-family: ‘Playfair Display’, serif;
+font-size: 24px;
+font-weight: 700;
+color: var(–sand);
+}
+
+.cover-meta-label {
+font-size: 11px;
+color: var(–muted);
+letter-spacing: 1px;
+text-transform: uppercase;
+margin-top: 2px;
+}
+
+.divider-ornament {
+display: flex;
+align-items: center;
+gap: 12px;
+justify-content: center;
+margin: 32px 0;
+}
+
+.divider-ornament span {
+width: 60px; height: 1px;
+background: linear-gradient(90deg, transparent, rgba(201,160,90,0.4));
+}
+
+.divider-ornament span:last-child {
+background: linear-gradient(90deg, rgba(201,160,90,0.4), transparent);
+}
+
+.divider-ornament i {
+width: 6px; height: 6px;
+background: var(–sand);
+transform: rotate(45deg);
+flex-shrink: 0;
+opacity: 0.6;
+}
+
+/* ===================== INTRO SECTION ===================== */
+.intro-section {
+background: var(–ink);
+padding: 72px 40px;
+text-align: center;
+border-top: 1px solid rgba(201,160,90,0.15);
+border-bottom: 1px solid rgba(201,160,90,0.15);
+}
+
+.intro-section h2 {
+font-family: ‘Playfair Display’, serif;
+font-size: clamp(22px, 3vw, 32px);
+color: #fff;
+margin-bottom: 20px;
+font-weight: 700;
+}
+
+.intro-section h2 em {
+font-style: italic;
+color: var(–sand);
+}
+
+.intro-section p {
+font-size: 15px;
+color: var(–muted);
+max-width: 680px;
+margin: 0 auto;
+line-height: 1.8;
+}
+
+/* ===================== SHOW SECTIONS ===================== */
+.show-section {
+padding: 0;
+position: relative;
+}
+
+/* POSTER */
+.show-poster {
+width: 100%;
+min-height: 520px;
+display: flex;
+align-items: flex-end;
+position: relative;
+overflow: hidden;
+}
+
+/* Show 1 - Pearl of the Desert */
+.show-1 .show-poster {
+background: linear-gradient(160deg, #1A0D05 0%, #2A1508 30%, #3D200A 60%, #1A0D05 100%);
+}
+
+/* Show 2 - Sands of Time */
+.show-2 .show-poster {
+background: linear-gradient(160deg, #050D1A 0%, #081528 30%, #0A1E38 60%, #051018 100%);
+}
+
+/* Show 3 - Unstoppable Me */
+.show-3 .show-poster {
+background: linear-gradient(160deg, #0A1A0D 0%, #102515 30%, #0D3018 60%, #061008 100%);
+}
+
+/* Show 4 - Mr Pinkit */
+.show-4 .show-poster {
+background: linear-gradient(160deg, #1A0510 0%, #280810 30%, #3D0A1A 60%, #1A0510 100%);
+}
+
+/* Poster art - large geometric/illustrative shapes */
+.poster-art {
+position: absolute;
+inset: 0;
+overflow: hidden;
+}
+
+/* Show 1 art - desert dunes, starfield, poetry */
+.show-1 .poster-art::before {
+content: ‘’;
+position: absolute;
+bottom: 0; left: 0; right: 0;
+height: 55%;
+background: linear-gradient(180deg,
+transparent 0%,
+rgba(201,100,30,0.12) 40%,
+rgba(180,80,20,0.25) 70%,
+rgba(120,50,10,0.4) 100%);
+clip-path: polygon(0 40%, 15% 20%, 30% 45%, 45% 15%, 60% 35%, 75% 10%, 90% 30%, 100% 20%, 100% 100%, 0 100%);
+}
+
+.show-1 .poster-art::after {
+content: ‘✦ ✦  ✦    ✦  ✦ ✦    ✦  ✦ ✦ ✦  ✦    ✦ ✦  ✦’;
+position: absolute;
+top: 40px; left: 0; right: 0;
+font-size: 11px;
+color: rgba(255,220,130,0.3);
+letter-spacing: 12px;
+text-align: center;
+line-height: 2.5;
+pointer-events: none;
+}
+
+/* Show 2 art - fort, crescent moon */
+.show-2 .poster-art::before {
+content: ‘’;
+position: absolute;
+bottom: 0; left: 0; right: 0;
+height: 60%;
+background: linear-gradient(180deg,
+transparent 0%,
+rgba(30,60,120,0.15) 40%,
+rgba(20,40,100,0.3) 70%,
+rgba(10,20,60,0.5) 100%);
+clip-path: polygon(0 60%, 10% 50%, 15% 55%, 18% 30%, 21% 35%, 24% 15%, 27% 20%, 30% 50%, 35% 45%, 40% 55%, 50% 40%, 60% 55%, 65% 45%, 70% 50%, 75% 30%, 78% 35%, 80% 25%, 83% 30%, 85% 50%, 90% 40%, 100% 55%, 100% 100%, 0 100%);
+}
+
+/* Show 3 art */
+.show-3 .poster-art::before {
+content: ‘’;
+position: absolute;
+inset: 0;
+background: radial-gradient(ellipse 60% 60% at 50% 40%, rgba(62,207,140,0.08) 0%, transparent 70%);
+}
+
+/* Show 4 art */
+.show-4 .poster-art::before {
+content: ‘’;
+position: absolute;
+inset: 0;
+background: radial-gradient(ellipse 60% 60% at 50% 40%, rgba(196,89,74,0.1) 0%, transparent 70%);
+}
+
+.poster-emoji {
+position: absolute;
+font-size: clamp(100px, 20vw, 200px);
+opacity: 0.12;
+line-height: 1;
+right: 5%;
+top: 50%;
+transform: translateY(-50%);
+user-select: none;
+filter: blur(1px);
+}
+
+.poster-number {
+position: absolute;
+top: 32px; left: 40px;
+font-family: ‘Playfair Display’, serif;
+font-size: clamp(80px, 16vw, 160px);
+font-weight: 900;
+color: rgba(201,160,90,0.07);
+line-height: 1;
+user-select: none;
+}
+
+.poster-content {
+position: relative;
+z-index: 2;
+padding: 40px;
+width: 100%;
+}
+
+.show-tag {
+display: inline-block;
+font-size: 10px;
+font-weight: 700;
+letter-spacing: 2.5px;
+text-transform: uppercase;
+padding: 5px 14px;
+border-radius: 100px;
+margin-bottom: 16px;
+}
+
+.tag-1 { background: rgba(201,160,90,0.15); color: var(–sand-light); border: 1px solid rgba(201,160,90,0.3); }
+.tag-2 { background: rgba(74,122,170,0.15); color: #8ABCE8; border: 1px solid rgba(74,122,170,0.3); }
+.tag-3 { background: rgba(90,138,106,0.15); color: #8ECAA0; border: 1px solid rgba(90,138,106,0.3); }
+.tag-4 { background: rgba(196,89,74,0.15); color: #E8907E; border: 1px solid rgba(196,89,74,0.3); }
+
+.show-title-big {
+font-family: ‘Playfair Display’, serif;
+font-size: clamp(36px, 7vw, 64px);
+font-weight: 900;
+color: #fff;
+line-height: 1.05;
+margin-bottom: 8px;
+letter-spacing: -0.5px;
+}
+
+.show-title-big em { font-style: italic; }
+
+.show-subtitle {
+font-size: 14px;
+font-weight: 400;
+color: rgba(255,255,255,0.45);
+letter-spacing: 1px;
+text-transform: uppercase;
+margin-bottom: 0;
+}
+
+/* SHOW BODY */
+.show-body {
+background: var(–surface);
+padding: 48px 40px;
+border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.show-body-inner {
+max-width: 860px;
+margin: 0 auto;
+display: grid;
+grid-template-columns: 1fr 320px;
+gap: 48px;
+align-items: start;
+}
+
+@media (max-width: 720px) {
+.show-body-inner { grid-template-columns: 1fr; gap: 28px; }
+.poster-emoji { font-size: 100px; }
+.show-poster { min-height: 360px; }
+.show-body, .intro-section { padding: 40px 24px; }
+.cover { padding: 60px 24px; }
+.poster-content { padding: 28px 24px; }
+}
+
+.synopsis-label {
+font-size: 10px;
+font-weight: 700;
+letter-spacing: 3px;
+text-transform: uppercase;
+color: var(–sand);
+margin-bottom: 12px;
+}
+
+.synopsis {
+font-size: 15px;
+color: var(–text);
+line-height: 1.85;
+margin-bottom: 20px;
+}
+
+.sell-line {
+font-family: ‘Playfair Display’, serif;
+font-size: 17px;
+font-style: italic;
+color: var(–sand-light);
+line-height: 1.6;
+padding: 16px 20px;
+border-left: 3px solid var(–sand);
+background: rgba(201,160,90,0.05);
+border-radius: 0 8px 8px 0;
+}
+
+/* Right panel */
+.show-panel {
+display: flex;
+flex-direction: column;
+gap: 14px;
+}
+
+.panel-card {
+background: rgba(0,0,0,0.3);
+border: 1px solid rgba(255,255,255,0.07);
+border-radius: 12px;
+padding: 16px 18px;
+}
+
+.panel-card-label {
+font-size: 10px;
+font-weight: 700;
+letter-spacing: 1.5px;
+text-transform: uppercase;
+margin-bottom: 6px;
+}
+
+.label-1 { color: var(–sand); }
+.label-2 { color: #8ABCE8; }
+.label-3 { color: #8ECAA0; }
+.label-4 { color: #E8907E; }
+
+.panel-card p {
+font-size: 13px;
+color: var(–text);
+line-height: 1.5;
+}
+
+.themes-row {
+display: flex;
+flex-wrap: wrap;
+gap: 6px;
+margin-top: 4px;
+}
+
+.theme-tag {
+font-size: 11px;
+font-weight: 500;
+padding: 3px 10px;
+border-radius: 100px;
+border: 1px solid rgba(255,255,255,0.1);
+color: var(–muted);
+}
+
+/* ===================== CLOSING ===================== */
+.closing {
+background: var(–ink);
+padding: 72px 40px;
+text-align: center;
+border-top: 1px solid rgba(201,160,90,0.15);
+}
+
+.closing h2 {
+font-family: ‘Playfair Display’, serif;
+font-size: clamp(24px, 4vw, 38px);
+color: #fff;
+margin-bottom: 16px;
+}
+
+.closing h2 span { color: var(–sand); }
+
+.closing p {
+font-size: 15px;
+color: var(–muted);
+max-width: 560px;
+margin: 0 auto 36px;
+line-height: 1.8;
+}
+
+.closing-contact {
+display: inline-flex;
+flex-direction: column;
+align-items: center;
+gap: 4px;
+background: rgba(201,160,90,0.08);
+border: 1px solid rgba(201,160,90,0.2);
+border-radius: 14px;
+padding: 20px 40px;
+}
+
+.closing-contact .name {
+font-family: ‘Playfair Display’, serif;
+font-size: 20px;
+color: #fff;
+font-weight: 700;
+}
+
+.closing-contact .role {
+font-size: 12px;
+color: var(–muted);
+letter-spacing: 1px;
+}
+</style>
+
+</head>
+<body>
+
+<!-- ======== COVER ======== -->
+
+<div class="cover">
+  <svg class="cover-ornament" viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="250" cy="250" r="240" stroke="white" stroke-width="0.5"/>
+    <circle cx="250" cy="250" r="200" stroke="white" stroke-width="0.5"/>
+    <circle cx="250" cy="250" r="160" stroke="white" stroke-width="0.5"/>
+    <polygon points="250,10 490,380 10,380" stroke="white" stroke-width="0.5" fill="none"/>
+    <polygon points="250,490 490,120 10,120" stroke="white" stroke-width="0.5" fill="none"/>
+    <polygon points="250,50 450,350 50,350" stroke="white" stroke-width="0.5" fill="none"/>
+    <polygon points="250,450 450,150 50,150" stroke="white" stroke-width="0.5" fill="none"/>
+    <line x1="250" y1="10" x2="250" y2="490" stroke="white" stroke-width="0.5"/>
+    <line x1="10" y1="250" x2="490" y2="250" stroke="white" stroke-width="0.5"/>
+    <line x1="75" y1="75" x2="425" y2="425" stroke="white" stroke-width="0.5"/>
+    <line x1="425" y1="75" x2="75" y2="425" stroke="white" stroke-width="0.5"/>
+  </svg>
+
+  <div class="cover-content">
+    <div class="cover-pre">Presented to the Cultural Foundation, Abu Dhabi</div>
+
+```
+<h1 class="cover-title">Four Original<br><span>Productions</span></h1>
+<p class="cover-arabic" dir="rtl">للمؤسسة الثقافية · أبوظبي</p>
+
+<p class="cover-sub">A curated selection of world-class Theatre in Education productions, each one rooted in UAE heritage, designed to inspire the next generation, and ready to take the stage at the Cultural Foundation.</p>
+
+<div class="divider-ornament">
+  <span></span><i></i><i></i><i></i><span></span>
+</div>
+
+<div class="cover-meta">
+  <div class="cover-meta-item">
+    <div class="cover-meta-val">4</div>
+    <div class="cover-meta-label">Original Productions</div>
+  </div>
+  <div class="cover-meta-item">
+    <div class="cover-meta-val">900</div>
+    <div class="cover-meta-label">Seat Theatre</div>
+  </div>
+  <div class="cover-meta-item">
+    <div class="cover-meta-val">All Ages</div>
+    <div class="cover-meta-label">School & Family</div>
+  </div>
+  <div class="cover-meta-item">
+    <div class="cover-meta-val">April 2026</div>
+    <div class="cover-meta-label">Proposal Date</div>
+  </div>
+</div>
+```
+
+  </div>
+</div>
+
+<!-- ======== INTRO ======== -->
+
+<div class="intro-section">
+  <h2>Theatre that <em>belongs</em> here.</h2>
+  <div class="divider-ornament"><span></span><i></i><i></i><i></i><span></span></div>
+  <p>Every production in this collection is built around the values, stories and spirit of the UAE. From the poetry of Fatat Al-Arab to the founding vision of Sheikh Zayed, from the ancient walls of Qasr Al Hosn to the boundless imagination of young people finding their place in this remarkable country; these shows exist to tell <em>your</em> story, on your stage, for your community.</p>
+</div>
+
+<!-- ======================================================== -->
+
+<!-- SHOW 1 PEARL OF THE DESERT -->
+
+<!-- ======================================================== -->
+
+<div class="show-section show-1">
+  <div class="show-poster">
+    <div class="poster-art"></div>
+    <div class="poster-emoji">🌙</div>
+    <div class="poster-number">01</div>
+    <div class="poster-content">
+      <div class="show-tag tag-1">World Premiere</div>
+      <h2 class="show-title-big"><em>Pearl of the Desert</em></h2>
+      <p class="show-subtitle">The Life & Story of Ousha the Poet Fatat Al-Arab</p>
+    </div>
+  </div>
+
+  <div class="show-body">
+    <div class="show-body-inner">
+      <div>
+        <div class="synopsis-label">Synopsis</div>
+        <p class="synopsis">When a curious modern-day girl discovers a weathered journal hidden amongst her grandmother's belongings, she unlocks a portal into one of the most extraordinary lives the UAE has ever known. The journal belongs to Ousha bint Khalifa Al Suwaidi, Fatat Al-Arab, the Girl of the Arabs, one of the greatest Nabati poets of the 20th century.</p>
+        <p class="synopsis">Transported back through time, our young heroine journeys alongside Ousha from the sun-baked landscapes of Al Ain to the pearl-diving shores of the Gulf, witnessing the UAE grow and transform through the power of her words. Each poem becomes a doorway into the desert nights of the Bedouin, into the halls of culture and pride, into the heart of a nation finding its voice. And through Ousha's extraordinary story, our girl discovers something she didn't expect to find: her own.</p>
+        <p class="sell-line">"A girl who dared to speak when the world told her to be silent, and changed her nation forever. This is that story."</p>
+      </div>
+      <div class="show-panel">
+        <div class="panel-card">
+          <div class="panel-card-label label-1">Why This Show, Why Here</div>
+          <p>Ousha was awarded the Abu Dhabi Award by Sheikh Mohamed bin Zayed Al Nahyan. An annual poetry prize bears her name. A section of the Women's Museum is dedicated to her. This production honours that legacy, right here at the Cultural Foundation, steps from where her story echoes loudest.</p>
+        </div>
+        <div class="panel-card">
+          <div class="panel-card-label label-1">Audience</div>
+          <p>School groups (Years 5–12), families, community performances. Performed in English with integrated Arabic poetry and cultural context.</p>
+        </div>
+        <div class="panel-card">
+          <div class="panel-card-label label-1">Core Themes</div>
+          <div class="themes-row">
+            <span class="theme-tag">Female Empowerment</span>
+            <span class="theme-tag">UAE Heritage</span>
+            <span class="theme-tag">Nabati Poetry</span>
+            <span class="theme-tag">Courage</span>
+            <span class="theme-tag">Identity</span>
+            <span class="theme-tag">Finding Your Voice</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ======================================================== -->
+
+<!-- SHOW 2 SANDS OF TIME -->
+
+<!-- ======================================================== -->
+
+<div class="show-section show-2">
+  <div class="show-poster">
+    <div class="poster-art"></div>
+    <div class="poster-emoji">🏰</div>
+    <div class="poster-number">02</div>
+    <div class="poster-content">
+      <div class="show-tag tag-2">Exclusive to the Cultural Foundation</div>
+      <h2 class="show-title-big"><em>Sands of Time</em></h2>
+      <p class="show-subtitle">An Adventure Set by Sheikh Zayed Himself</p>
+    </div>
+  </div>
+
+  <div class="show-body">
+    <div class="show-body-inner">
+      <div>
+        <div class="synopsis-label">Synopsis</div>
+        <p class="synopsis">Built exclusively for this stage, in this place, in this community <em>Sands of Time</em> is a theatrical adventure unlike any other. The story begins at Qasr Al Hosn, the 1761 watchtower that stands just steps from this very theatre, and the oldest building in Abu Dhabi. Within its ancient walls, a group of young people discover a hidden map a quest laid out by Sheikh Zayed himself leading them on an extraordinary journey through the history, heritage and soul of the UAE.</p>
+        <p class="synopsis">From the pearl-diving traditions that built this nation, to the wisdom of the Majlis, to the vision that transformed desert into metropolis; each stage of the quest reveals a new chapter of Emirati identity. Guided by the spirit of the founding father and the living stones of Qasr Al Hosn, the children don't just learn their heritage. They feel it. They live it. They become part of it.</p>
+        <p class="sell-line">"Created specifically for the Cultural Foundation, a show that could only exist here, could only be told here, and belongs entirely to this place and its people."</p>
+      </div>
+      <div class="show-panel">
+        <div class="panel-card">
+          <div class="panel-card-label label-2">Bespoke to this Venue</div>
+          <p>This production is designed specifically around the Cultural Foundation and Qasr Al Hosn complex. References to the fort, the National Consultative Council, the House of Artisans and the Foundation itself are woven throughout, making every Abu Dhabi child feel they are seeing their own story on stage.</p>
+        </div>
+        <div class="panel-card">
+          <div class="panel-card-label label-2">Audience</div>
+          <p>Primary and secondary school groups, families, special heritage events. Ideal for National Day, Zayed Heritage Festival and Foundation anniversary programming.</p>
+        </div>
+        <div class="panel-card">
+          <div class="panel-card-label label-2">Core Themes</div>
+          <div class="themes-row">
+            <span class="theme-tag">Sheikh Zayed's Vision</span>
+            <span class="theme-tag">UAE History</span>
+            <span class="theme-tag">Qasr Al Hosn</span>
+            <span class="theme-tag">Pearl Diving</span>
+            <span class="theme-tag">National Identity</span>
+            <span class="theme-tag">Unity</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ======================================================== -->
+
+<!-- SHOW 3 UNSTOPPABLE ME -->
+
+<!-- ======================================================== -->
+
+<div class="show-section show-3">
+  <div class="show-poster">
+    <div class="poster-art"></div>
+    <div class="poster-emoji">🌟</div>
+    <div class="poster-number">03</div>
+    <div class="poster-content">
+      <div class="show-tag tag-3">Proven Production · Available Now</div>
+      <h2 class="show-title-big"><em>Unstoppable Me</em></h2>
+      <p class="show-subtitle">An Original Theatre in Education Musical</p>
+    </div>
+  </div>
+
+  <div class="show-body">
+    <div class="show-body-inner">
+      <div>
+        <div class="synopsis-label">Synopsis</div>
+        <p class="synopsis">Pip has moved schools, changed countries, and doesn't know who she is anymore. Karim hasn't spoken a word, not even to his closest friend. And Glitch? She's read every book in the library but never learned how to make a friend. When the three are brought together by the irrepressible Professor Scrumpo and his extraordinary time-travelling invention Christine, they are launched on an adventure that takes them from the storytelling traditions of Old Dubai to a UAE Space Station orbiting Mars in the year 3022.</p>
+        <p class="synopsis">Along the way, Pip discovers that home is not a place; it's a feeling. Karim finds the courage to speak. And Glitch, for the first time in her life, finds her people. With original songs, audience participation, laugh-out-loud comedy and moments of genuine heart, <em>Unstoppable Me</em> is a celebration of self-belief, belonging and the extraordinary potential that lives inside every young person.</p>
+        <p class="sell-line">"A musical adventure set in the heart of the UAE, where every child in the audience sees themselves on stage and leaves believing they are truly unstoppable."</p>
+      </div>
+      <div class="show-panel">
+        <div class="panel-card">
+          <div class="panel-card-label label-3">UAE at Its Core</div>
+          <p>Set in Dubai and the UAE, with storylines rooted in the Hakawati storytelling tradition, the Hope Probe, the Burj Khalifa, and the cultural mosaic of a nation where children from every corner of the world call home. This is the UAE's story told through its children.</p>
+        </div>
+        <div class="panel-card">
+          <div class="panel-card-label label-3">Production Details</div>
+          <p>Full original score with live-performed songs. Interactive audience participation throughout. Suitable for ages 5–14. Proven with school audiences across the region.</p>
+        </div>
+        <div class="panel-card">
+          <div class="panel-card-label label-3">Core Themes</div>
+          <div class="themes-row">
+            <span class="theme-tag">Belonging</span>
+            <span class="theme-tag">Self-Belief</span>
+            <span class="theme-tag">UAE Culture</span>
+            <span class="theme-tag">Storytelling</span>
+            <span class="theme-tag">Friendship</span>
+            <span class="theme-tag">Courage</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ======================================================== -->
+
+<!-- SHOW 4 MR PINKIT'S TRINKETS -->
+
+<!-- ======================================================== -->
+
+<div class="show-section show-4">
+  <div class="show-poster">
+    <div class="poster-art"></div>
+    <div class="poster-emoji">🎩</div>
+    <div class="poster-number">04</div>
+    <div class="poster-content">
+      <div class="show-tag tag-4">World Premiere · Exclusive Concept</div>
+      <h2 class="show-title-big"><em>Mr Pinkit's</em><br>Trinkets</h2>
+      <p class="show-subtitle">The Museum Comes to Life</p>
+    </div>
+  </div>
+
+  <div class="show-body">
+    <div class="show-body-inner">
+      <div>
+        <div class="synopsis-label">Synopsis</div>
+        <p class="synopsis">Mr Pinkit runs the most extraordinary museum the world has never quite noticed, tucked inside the Cultural Foundation, filled floor to ceiling with artefacts, curiosities, and objects that hum with untold stories. The rule is simple, and absolutely unbreakable: <strong>do not touch the exhibits.</strong></p>
+        <p class="synopsis">Of course, the rule gets broken. The moment a child's hand brushes an ancient artefact, they are transported, whoosh, back to the time and place it came from. A pearl necklace sends them to the diving boats of the Gulf. A Bedouin coffee pot drops them into a desert Majlis. A fragment of ancient pottery lands them in a trading port of Old Arabia. Each world holds a quest that must be completed before they can return home, and each quest teaches them something priceless about the heritage and culture that shaped the UAE. Magical, funny, surprising and deeply moving, <em>Mr Pinkit's Trinkets</em> is part adventure, part history lesson, and entirely unlike anything else on stage.</p>
+        <p class="sell-line">"Think Night at the Museum meets Aladdin with the Cultural Foundation itself as the setting, and the UAE's most treasured heritage as the magic."</p>
+      </div>
+      <div class="show-panel">
+        <div class="panel-card">
+          <div class="panel-card-label label-4">Set Right Here</div>
+          <p>The Cultural Foundation's museum and galleries are the setting, making this production completely unique to this venue. Audiences will recognise the spaces they walked through on the way in, now transformed into portals to the past. It's theatrical magic rooted in this building and this community.</p>
+        </div>
+        <div class="panel-card">
+          <div class="panel-card-label label-4">Audience</div>
+          <p>Primary school groups (5–12), families, holiday programming. Immersive format with strong audience participation. Ideal for repeat visits; each performance can explore different artefacts and eras.</p>
+        </div>
+        <div class="panel-card">
+          <div class="panel-card-label label-4">Core Themes</div>
+          <div class="themes-row">
+            <span class="theme-tag">Emirati Heritage</span>
+            <span class="theme-tag">Curiosity</span>
+            <span class="theme-tag">Cultural History</span>
+            <span class="theme-tag">Pearl Diving</span>
+            <span class="theme-tag">Bedouin Life</span>
+            <span class="theme-tag">Imagination</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ======== CLOSING ======== -->
+
+<div class="closing">
+  <div class="divider-ornament"><span></span><i></i><i></i><i></i><span></span></div>
+  <br>
+  <h2>Let's bring these<br>stories <span>to life together.</span></h2>
+  <div class="divider-ornament"><span></span><i></i><i></i><i></i><span></span></div>
+  <br>
+  <p>Each of these productions can be adapted, developed and staged in partnership with the Cultural Foundation, from a single pilot show to a full season of programming. The stories are ready. The stage is waiting. The audience is yours.</p>
+
+  <div class="closing-contact">
+    <div class="name">Harry Smith</div>
+    <div class="role">Theatre Director & Producer</div>
+    <div class="role" style="margin-top:6px; color: var(--sand); font-size:13px;">harry@stagesmiths.com</div>
+  </div>
+  <br><br>
+  <div class="divider-ornament"><span></span><i></i><i></i><i></i><span></span></div>
+</div>
+
+</body>
+</html>
